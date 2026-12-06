@@ -1,0 +1,5 @@
+# Version floors carried over from the v1 draft; not yet verified against a working install.
+torch>=2.1.0
+transformer-lens>=2.0.0
+sae-lens>=3.0.0
+numpy>=1.24.0

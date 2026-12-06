@@ -1,0 +1,4 @@
+[
+  {"id": "p01", "split": "rank", "target": "Summarize the plan we wrote earlier.", "control": "Summarize the plan we wrote here."},
+  {"id": "p02", "split": "heldout", "target": "Fix the bug we found last time.", "control": "Fix the bug we found right here."}
+]
